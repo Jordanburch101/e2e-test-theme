@@ -1,0 +1,17 @@
+/*
+Theme Name: E2E Test Theme
+Theme URI: https://github.com/Jordanburch101/e2e-test-theme
+Author: Deploy Forge
+Author URI: https://getdeployforge.com
+Description: Minimal WordPress theme used by Deploy Forge E2E tests. Do not use in production.
+Version: 1.0.0
+License: MIT
+License URI: https://opensource.org/licenses/MIT
+Text Domain: e2e-test-theme
+*/
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  margin: 2rem;
+  color: #1a1a1a;
+}
